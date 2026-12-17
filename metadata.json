@@ -1,0 +1,6 @@
+{
+  "name": "Kevzpay",
+  "description": "Kevzpay — Online rewards and digital payment platform to complete tasks, earn rewards, buy airtime and data, pay bills, redeem vouchers, and withdraw earnings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
